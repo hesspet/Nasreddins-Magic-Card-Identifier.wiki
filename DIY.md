@@ -6,7 +6,7 @@ Da, wenn Zuschauer Tarotkarten kennen, eignet sich ein Blatt mit Raider-Waite gu
 
 Hier ein Beispiel auf aktuelle Quellen Stand 17.9.2925
 
-* UHU Klebestift 40g Variante (in jedem Bastelladen oder bei [Amazon)(https://www.amazon.de/UHU-stic-bew%C3%A4hrte-Klebestift-dauerhaft/dp/B00ALTIHHI)
+* UHU Klebestift 40g Variante (in jedem Bastelladen oder bei [Amazon](https://www.amazon.de/UHU-stic-bew%C3%A4hrte-Klebestift-dauerhaft/dp/B00ALTIHHI)
 * Spielkarten z.B. bei Temu.com
   * [Temu Suche: tarot rider waite](https://www.temu.com/search_result.html?search_key=tarot%20rider%20waite&search_method=suggest&refer_page_el_sn=200010&srch_enter_source=top_search_entrance_10032&__vt=1&sprefix=tarot%20rider%20waite)
   * Einfach die günstigsten für ca. 4€ nehmen. Das sind einfache dünne Papierkarten
