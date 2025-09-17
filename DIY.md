@@ -21,3 +21,4 @@ Da, wenn Zuschauer Tarotkarten kennen, eignet sich ein Blatt mit Raider-Waite gu
   * Dies sind die NFC Tags mit dem kleinsten Speicher und daher die günstigsten. 
   * Diese Tags mit 144 Bytes Speicher reichen für unsere Zwecke vollkommen aus.
   * z.B.: [Anazon Suche:Nfc Sticker Ntag213](https://www.amazon.de/s?k=Nfc+Sticker+Ntag213&i=office-products&__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2MP6G1ZDODR0D&sprefix=nfc+sticker+ntag213%2Coffice-products%2C85&ref=nb_sb_noss_1)
+  * siehe auch [[NFC Tags (NXP NTAG...) Übersicht]]
