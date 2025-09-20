@@ -7,6 +7,7 @@
 * Dokumentation des Boards von elechouse
   * https://www.elechouse.com/elechouse/images/product/PN532_module_V3/PN532_%20Manual_V3.pdf (Liegt auch unter /Datasheets hier im Projekt)
   * Detailierte Doku über das Board
+* Github Arduino Library von elechouse.com für das Board mit der HSL Erweiterung https://github.com/elechouse/PN532
 * Schaltplan des Boards (hier im Projekt)
   * https://github.com/hesspet/Nasreddins-Magic-Card-Identifier/blob/main/Datasheets/PN532_shematic_drowing.pdf
 * Datasheet PN532 (hier im Projekt, zum Teil mit Kommentaren von Peter)
