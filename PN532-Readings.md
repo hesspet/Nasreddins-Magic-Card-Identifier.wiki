@@ -1,6 +1,6 @@
 # Quellen und Projekte 
 
-... für den eingesetzten Leser PN532
+... für den eingesetzten Leser PN532 (Board von Elechouse Version 3)
 
 * Usermanual von NXP 
   * https://www.nxp.com/docs/en/user-guide/141520.pdf (Liegt auch unter /Datasheets hier im Projekt)
