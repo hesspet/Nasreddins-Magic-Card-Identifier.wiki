@@ -6,7 +6,7 @@ Mangels eines Bildes der Rückseite der Platine wurden in dieser Grafik die Kabe
 
 Es ist auch nicht zu empfehlen für eine fertige Variante die Kabel per Stecker anzubinden. Bitte alles Löten.
 
-# Breadboard Testaufbau
+# Breadboard Testaufbau 1
 
 Hier mal ein Foto zum Testaufbau. Hier sieht man glaube ich ganz gut wie T-Display und der Cardreader miteinander verschaltet werden müssen.
 
