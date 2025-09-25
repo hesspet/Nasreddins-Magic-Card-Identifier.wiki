@@ -1,6 +1,6 @@
 # Verkabelung HSU Variante
 
-![Fritzing Sketch](https://github.com/hesspet/Nasreddins-Magic-Card-Identifier/blob/main/Images/NMCI_Fritzing_ Sketch.png)
+![Fritzing Sketch](https://github.com/hesspet/Nasreddins-Magic-Card-Identifier/blob/main/Images/NMCI_Fritzing_Sketch.png)
 
 # Breadboard Testaufbau
 
