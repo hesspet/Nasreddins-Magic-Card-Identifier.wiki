@@ -1,26 +1,50 @@
-# Quellen und Projekte 
+## Sources & Projects
 
-... für den eingesetzten Leser PN532 (Board von Elechouse Version 3)
+This collection of references and project links is for the PN532 reader used in this project (Elechouse PN532 Module V3).
 
-* Usermanual von NXP 
-  * https://www.nxp.com/docs/en/user-guide/141520.pdf (Liegt auch unter /Datasheets hier im Projekt)
-* Dokumentation des Boards von elechouse
-  * https://www.elechouse.com/elechouse/images/product/PN532_module_V3/PN532_%20Manual_V3.pdf (Liegt auch unter /Datasheets hier im Projekt)
-  * Detailierte Doku über das Board
-* Github Arduino Library von elechouse.com für das Board mit der HSL Erweiterung https://github.com/elechouse/PN532
-* Schaltplan des Boards (hier im Projekt)
-  * https://github.com/hesspet/Nasreddins-Magic-Card-Identifier/blob/main/Datasheets/PN532_shematic_drowing.pdf
-* Datasheet PN532 (hier im Projekt, zum Teil mit Kommentaren von Peter)
-  * https://github.com/hesspet/Nasreddins-Magic-Card-Identifier/blob/main/Datasheets/PN532_C1_Near%20Field%20Communication%20(NFC)%20controller.pdf
-* ESP32 PN532 NFC Module Pinout, Wiring, ESP32 and more https://www.espboards.dev/sensors/pn532/ 
-  * Gute kurze Dokumentation mit Verdrahtungsplänen, Pinbeschreibung etc.
-* ESP32 and NFC over I2C - https://warlord0blog.wordpress.com/2021/10/09/esp32-and-nfc-over-i2c/ 
-  * Ganz gutes Beispiel
+- **NXP User Manual**  
+  - https://www.nxp.com/docs/en/user-guide/141520.pdf  
+  (Also included in this project under `/Datasheets`)
 
-# Erwähnenswert
+- **Elechouse PN532 Module V3 — Module Documentation**  
+  - https://www.elechouse.com/elechouse/images/product/PN532_module_V3/PN532_%20Manual_V3.pdf  
+  (Also available in `/Datasheets` in this project)  
+  - Detailed documentation for the Elechouse board.
 
-* https://github.com/lucafaccin/esp-pn532 Ein ESP32 Projekt mit einer eigenen Implementierung
-* https://github.com/revk/ESP32-PN532 MyFair Implementierung
-* Bruce https://github.com/pr3y/Bruce
-  * Hacking tool mit NFC Anbindung
-  
+- **Elechouse Arduino Library (with HSL extension)**  
+  - https://github.com/elechouse/PN532
+
+- **Schematic of the Elechouse Board** (in this project)  
+  - https://github.com/hesspet/Nasreddins-Magic-Card-Identifier/blob/main/Datasheets/PN532_shematic_drowing.pdf
+
+- **PN532 Datasheet** (in this project — partially annotated by Peter)  
+  - https://github.com/hesspet/Nasreddins-Magic-Card-Identifier/blob/main/Datasheets/PN532_C1_Near%20Field%20Communication%20(NFC)%20controller.pdf
+
+- **ESP32 PN532 NFC Module — Pinout, Wiring, ESP32 and more**  
+  - https://www.espboards.dev/sensors/pn532/  
+  - A concise, practical guide with wiring diagrams and pin descriptions.
+
+- **ESP32 and NFC over I²C — Example**  
+  - https://warlord0blog.wordpress.com/2021/10/09/esp32-and-nfc-over-i2c/  
+  - A good hands-on example of using the PN532 with an ESP32 over I²C.
+
+## Noteworthy / Additional Projects
+
+- **esp-pn532 (by lucafaccin)** — ESP32 project with a custom implementation  
+  - https://github.com/lucafaccin/esp-pn532
+
+- **ESP32-PN532 (revk)** — MyFair implementation for ESP32  
+  - https://github.com/revk/ESP32-PN532
+
+- **Bruce (pr3y)** — Hacking tool that includes NFC support  
+  - https://github.com/pr3y/Bruce
+
+---
+
+### Short usage note
+The links above include official datasheets, module documentation, wiring guides and several community implementations. They are useful for:
+- understanding PN532 command set and register map (NXP datasheet),
+- wiring and module specifics (Elechouse manual, espboards.dev),
+- example code and libraries (Elechouse Arduino lib, esp-pn532 and other GitHub projects),
+- schematic reference for hardware debugging (project schematic PDF).
+
