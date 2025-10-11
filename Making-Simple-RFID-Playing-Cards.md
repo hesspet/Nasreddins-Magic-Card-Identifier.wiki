@@ -26,6 +26,3 @@ I simply bought two sets and glued the cards together using a UHU glue stick, wi
   * Example: [Amazon search: Nfc Sticker Ntag213](https://www.amazon.de/s?k=Nfc+Sticker+Ntag213&i=office-products&__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2MP6G1ZDODR0D&sprefix=nfc+sticker+ntag213%2Coffice-products%2C85&ref=nb_sb_noss_1)  
   * See also: [[NFC Tags (NXP NTAG...) Overview]]
 
-# Video
-
-Jump into the video here to view more about the DIY of the cards: https://youtu.be/G3h274TyvUc?si=Jvq1NkbyhuAAnMv2&t=169
